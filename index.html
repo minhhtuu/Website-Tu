@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trang Web</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+}
+
+/* Thanh trên cùng */
+.topbar{
+    height:40px;
+    background:#f5f5f5;
+    border-bottom:1px solid #ccc;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 15px;
+}
+
+.menu-icon{
+    font-size:28px;
+    color:#5fa8ff;
+    cursor:pointer;
+}
+
+.right-menu{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    font-size:14px;
+}
+
+.right-menu a{
+    text-decoration:none;
+    color:black;
+}
+
+/* Thanh menu chính */
+.navbar{
+    background:#e8e8e8;
+    height:68px;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+}
+
+.navbar a{
+    text-decoration:none;
+    color:#222;
+    font-size:24px;
+}
+
+.navbar a:hover{
+    color:#007bff;
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+    <div class="menu-icon">☰</div>
+
+    <div class="right-menu">
+        <a href="#">Tiếng Việt</a>
+        <a href="#">🌙</a>
+        <a href="dangnhap.html">Đăng nhập</a>
+        <a href="dki.html">Đăng ký</a>
+    </div>
+</div>
+
+<div class="navbar">
+    <a href="#">Giới thiệu</a>
+    <a href="#">Bài tập</a>
+    <a href="#">Kỳ thi</a>
+    <a href="#">Khóa học</a>
+    <a href="#">Nhóm</a>
+</div>
+
+</body>
+</html>
